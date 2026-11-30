@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T12:03:53+00:00",
- "generatedIst": "30 Nov 2026, 17:33 IST",
+ "generatedAt": "2026-11-30T21:35:43+00:00",
+ "generatedIst": "01 Dec 2026, 03:05 IST",
  "asOfFix": "2026-11-27",
  "history": {
   "from": "1968-04-01",
@@ -8,17 +8,17 @@
   "lbmaTo": "2025-04-07"
  },
  "fx": {
-  "usdinr": 93.0,
-  "date": "2026-11-27",
+  "usdinr": 92.31,
+  "date": "2026-11-30",
   "source": "frankfurter.dev (ECB)"
  },
  "gold": {
   "usdOz": 3654.49,
-  "liveUsdOz": 3681.3,
+  "liveUsdOz": 3653.15,
   "inr": {
-   "parity": 11007.16,
-   "withDuty": 12658.23,
-   "withGst": 13037.98
+   "parity": 10841.95,
+   "withDuty": 12468.24,
+   "withGst": 12842.29
   },
   "last": 3654.4912,
   "sma50": 4015.3,
@@ -36,11 +36,11 @@
  },
  "silver": {
   "usdOz": 43.86,
-  "liveUsdOz": 43.998,
+  "liveUsdOz": 43.25,
   "inr": {
-   "parity": 131.55,
-   "withDuty": 151.29,
-   "withGst": 155.83
+   "parity": 128.36,
+   "withDuty": 147.61,
+   "withGst": 152.04
   },
   "last": 43.86,
   "sma50": 54.16,
@@ -58,7 +58,7 @@
  },
  "gsr": {
   "value": 83.322,
-  "liveValue": 83.67,
+  "liveValue": 84.466,
   "windowYears": 30,
   "percentile": 0.8581,
   "robustZ": 0.997,
@@ -1004,15 +1004,15 @@
     "name": "India large cap",
     "short": "Nifty 50",
     "what": "The Nifty 50, through an index fund. Measured off UTI's direct plan NAV.",
-    "weight": 0.211,
+    "weight": 0.215,
     "riskShare": 0.1667,
-    "vol": 17.23,
-    "volEwma": 16.9,
+    "vol": 17.11,
+    "volEwma": 16.67,
     "volLong": 17.54,
-    "avgCorr": 0.338,
-    "ret1y": 0.0,
-    "mom12_1": -10.27,
-    "ddFromHigh": -1.1,
+    "avgCorr": 0.337,
+    "ret1y": -0.64,
+    "mom12_1": -9.29,
+    "ddFromHigh": -1.92,
     "source": "AMFI NAV via mfapi.in, scheme 120716"
    },
    {
@@ -1020,15 +1020,15 @@
     "name": "India midcap",
     "short": "Nifty Midcap 150",
     "what": "The Nifty Midcap 150. Higher beta than the Nifty and the usual way an Indian portfolio reaches for growth at home.",
-    "weight": 0.2238,
+    "weight": 0.2288,
     "riskShare": 0.1667,
-    "vol": 16.41,
-    "volEwma": 14.25,
-    "volLong": 18.31,
+    "vol": 16.23,
+    "volEwma": 13.85,
+    "volLong": 18.3,
     "avgCorr": 0.33,
-    "ret1y": 0.89,
-    "mom12_1": -4.22,
-    "ddFromHigh": -4.11,
+    "ret1y": 2.07,
+    "mom12_1": -3.86,
+    "ddFromHigh": -3.85,
     "source": "AMFI NAV via mfapi.in, scheme 147621"
    },
    {
@@ -1036,15 +1036,15 @@
     "name": "US large cap",
     "short": "S&P 500",
     "what": "The S&P 500, converted to rupees. The single most widely held equity index on earth.",
-    "weight": 0.1335,
+    "weight": 0.1338,
     "riskShare": 0.1667,
-    "vol": 25.97,
-    "volEwma": 31.22,
-    "volLong": 19.36,
-    "avgCorr": 0.369,
-    "ret1y": 7.85,
-    "mom12_1": 23.88,
-    "ddFromHigh": -12.32,
+    "vol": 26.18,
+    "volEwma": 31.56,
+    "volLong": 19.37,
+    "avgCorr": 0.37,
+    "ret1y": 9.88,
+    "mom12_1": 23.26,
+    "ddFromHigh": -10.18,
     "source": "FRED SP500, converted to rupees"
    },
    {
@@ -1052,15 +1052,15 @@
     "name": "US tech",
     "short": "Nasdaq 100",
     "what": "The Nasdaq 100, converted to rupees. Concentrated in a handful of very large technology companies.",
-    "weight": 0.0977,
+    "weight": 0.0981,
     "riskShare": 0.1667,
-    "vol": 36.75,
-    "volEwma": 45.81,
-    "volLong": 24.54,
+    "vol": 36.98,
+    "volEwma": 46.17,
+    "volLong": 24.56,
     "avgCorr": 0.349,
-    "ret1y": 4.52,
-    "mom12_1": 27.54,
-    "ddFromHigh": -20.29,
+    "ret1y": 7.65,
+    "mom12_1": 26.05,
+    "ddFromHigh": -17.54,
     "source": "FRED NASDAQ100, converted to rupees"
    },
    {
@@ -1068,15 +1068,15 @@
     "name": "Emerging ex India",
     "short": "EM ex India",
     "what": "China, Taiwan, Korea and Brazil, through an Indian feeder fund. Cheap on valuation for years, and still cheap.",
-    "weight": 0.149,
+    "weight": 0.1429,
     "riskShare": 0.1667,
-    "vol": 22.49,
-    "volEwma": 26.08,
-    "volLong": 18.21,
-    "avgCorr": 0.387,
-    "ret1y": 5.1,
-    "mom12_1": 23.27,
-    "ddFromHigh": -25.68,
+    "vol": 23.69,
+    "volEwma": 28.1,
+    "volLong": 18.25,
+    "avgCorr": 0.388,
+    "ret1y": 8.1,
+    "mom12_1": 23.38,
+    "ddFromHigh": -23.18,
     "source": "AMFI NAV via mfapi.in, scheme 119779"
    },
    {
@@ -1084,29 +1084,29 @@
     "name": "Gold",
     "short": "Gold",
     "what": "The same LBMA gold the other two boards are built on, in rupees per gram.",
-    "weight": 0.185,
+    "weight": 0.1814,
     "riskShare": 0.1667,
-    "vol": 25.69,
-    "volEwma": 31.63,
-    "volLong": 17.88,
-    "avgCorr": 0.154,
-    "ret1y": -13.13,
-    "mom12_1": 9.1,
-    "ddFromHigh": -33.71,
+    "vol": 26.43,
+    "volEwma": 32.81,
+    "volLong": 17.91,
+    "avgCorr": 0.155,
+    "ret1y": -10.48,
+    "mom12_1": 7.61,
+    "ddFromHigh": -31.59,
     "source": "LBMA gold PM fix, rupees per gram"
    }
   ],
   "corr": [
    [
     1.0,
-    0.735,
-    0.234,
-    0.175,
-    0.445,
-    0.101
+    0.734,
+    0.233,
+    0.174,
+    0.443,
+    0.1
    ],
    [
-    0.735,
+    0.734,
     1.0,
     0.211,
     0.17,
@@ -1114,40 +1114,40 @@
     0.119
    ],
    [
-    0.234,
+    0.233,
     0.211,
     1.0,
     0.81,
-    0.428,
-    0.163
+    0.43,
+    0.165
    ],
    [
-    0.175,
+    0.174,
     0.17,
     0.81,
     1.0,
-    0.424,
-    0.163
+    0.426,
+    0.166
    ],
    [
-    0.445,
+    0.443,
     0.417,
-    0.428,
-    0.424,
+    0.43,
+    0.426,
     1.0,
-    0.222
+    0.225
    ],
    [
-    0.101,
+    0.1,
     0.119,
-    0.163,
-    0.163,
-    0.222,
+    0.165,
+    0.166,
+    0.225,
     1.0
    ]
   ],
-  "portVol": 14.58,
-  "equalWeightVol": 16.12,
+  "portVol": 14.74,
+  "equalWeightVol": 16.37,
   "bounds": [
    0.05,
    0.35
@@ -1155,48 +1155,48 @@
   "deploy": 1.0,
   "window": {
    "from": "2019-09-11",
-   "to": "2026-11-25",
-   "days": 1659,
+   "to": "2026-11-27",
+   "days": 1660,
    "obsPerYear": 230.2,
    "years": 7.21
   },
   "backtest": {
    "sips": 62,
    "from": "2021-10-29",
-   "to": "2026-11-25",
+   "to": "2026-11-27",
    "invested": 310000,
    "monthly": 5000,
    "board": {
-    "multiple": 1.5051,
+    "multiple": 1.5371,
     "maxDrawdown": -12.94
    },
    "equal": {
-    "multiple": 1.4921,
+    "multiple": 1.5234,
     "maxDrawdown": -12.12
    },
    "solo": {
     "nifty50": {
-     "multiple": 1.2699,
+     "multiple": 1.2595,
      "maxDrawdown": -12.66
     },
     "midcap150": {
-     "multiple": 1.4194,
+     "multiple": 1.4231,
      "maxDrawdown": -16.2
     },
     "sp500": {
-     "multiple": 1.5543,
+     "multiple": 1.5921,
      "maxDrawdown": -16.58
     },
     "ndx100": {
-     "multiple": 1.6678,
+     "multiple": 1.7254,
      "maxDrawdown": -22.36
     },
     "emxi": {
-     "multiple": 1.3783,
+     "multiple": 1.4245,
      "maxDrawdown": -22.4
     },
     "gold": {
-     "multiple": 1.6628,
+     "multiple": 1.7159,
      "maxDrawdown": -28.62
     }
    },
@@ -1219,15 +1219,15 @@
     "name": "US large cap",
     "short": "S&P 500",
     "what": "The S&P 500, converted to rupees. The single most widely held equity index on earth.",
-    "weight": 0.2038,
+    "weight": 0.207,
     "riskShare": 0.2,
-    "vol": 25.41,
-    "volEwma": 31.19,
-    "volLong": 17.84,
+    "vol": 25.61,
+    "volEwma": 31.52,
+    "volLong": 17.85,
     "avgCorr": 0.335,
-    "ret1y": 7.27,
-    "mom12_1": 23.88,
-    "ddFromHigh": -12.32,
+    "ret1y": 10.13,
+    "mom12_1": 23.26,
+    "ddFromHigh": -10.18,
     "source": "FRED SP500, converted to rupees"
    },
    {
@@ -1235,15 +1235,15 @@
     "name": "US tech",
     "short": "Nasdaq 100",
     "what": "The Nasdaq 100, converted to rupees. Concentrated in a handful of very large technology companies.",
-    "weight": 0.1443,
+    "weight": 0.1469,
     "riskShare": 0.2,
-    "vol": 36.15,
-    "volEwma": 45.77,
-    "volLong": 22.76,
-    "avgCorr": 0.331,
-    "ret1y": 4.05,
-    "mom12_1": 27.54,
-    "ddFromHigh": -20.29,
+    "vol": 36.37,
+    "volEwma": 46.12,
+    "volLong": 22.78,
+    "avgCorr": 0.332,
+    "ret1y": 8.11,
+    "mom12_1": 26.05,
+    "ddFromHigh": -17.54,
     "source": "FRED NASDAQ100, converted to rupees"
    },
    {
@@ -1251,15 +1251,15 @@
     "name": "Emerging ex India",
     "short": "EM ex India",
     "what": "China, Taiwan, Korea and Brazil, through an Indian feeder fund. Cheap on valuation for years, and still cheap.",
-    "weight": 0.2562,
+    "weight": 0.2482,
     "riskShare": 0.2,
-    "vol": 21.81,
-    "volEwma": 26.05,
-    "volLong": 16.51,
-    "avgCorr": 0.266,
-    "ret1y": 4.59,
-    "mom12_1": 23.27,
-    "ddFromHigh": -25.68,
+    "vol": 23.04,
+    "volEwma": 28.07,
+    "volLong": 16.55,
+    "avgCorr": 0.267,
+    "ret1y": 8.0,
+    "mom12_1": 23.38,
+    "ddFromHigh": -23.18,
     "source": "AMFI NAV via mfapi.in, scheme 119779"
    },
    {
@@ -1267,15 +1267,15 @@
     "name": "Gold",
     "short": "Gold",
     "what": "The same LBMA gold the other two boards are built on, in rupees per gram.",
-    "weight": 0.2672,
+    "weight": 0.2656,
     "riskShare": 0.2,
-    "vol": 25.14,
-    "volEwma": 31.6,
-    "volLong": 16.3,
-    "avgCorr": 0.131,
-    "ret1y": -13.25,
-    "mom12_1": 9.1,
-    "ddFromHigh": -33.71,
+    "vol": 25.89,
+    "volEwma": 32.78,
+    "volLong": 16.32,
+    "avgCorr": 0.132,
+    "ret1y": -9.97,
+    "mom12_1": 7.61,
+    "ddFromHigh": -31.59,
     "source": "LBMA gold PM fix, rupees per gram"
    },
    {
@@ -1283,15 +1283,15 @@
     "name": "Bitcoin",
     "short": "Bitcoin",
     "what": "Bitcoin, held through a US listed spot Bitcoin ETF. Offshore only: no Indian mutual fund may hold crypto.",
-    "weight": 0.1285,
+    "weight": 0.1323,
     "riskShare": 0.2,
-    "vol": 57.52,
-    "volEwma": 45.9,
-    "volLong": 67.15,
+    "vol": 57.23,
+    "volEwma": 45.16,
+    "volLong": 67.17,
     "avgCorr": 0.06,
-    "ret1y": -33.08,
-    "mom12_1": -16.37,
-    "ddFromHigh": -50.24,
+    "ret1y": -33.02,
+    "mom12_1": -13.79,
+    "ddFromHigh": -49.19,
     "source": "blockchain.info market price, converted to rupees"
    }
   ],
@@ -1299,87 +1299,87 @@
    [
     1.0,
     0.79,
-    0.387,
-    0.134,
-    0.027
+    0.388,
+    0.135,
+    0.028
    ],
    [
     0.79,
     1.0,
-    0.384,
-    0.131,
-    0.019
+    0.385,
+    0.132,
+    0.02
    ],
    [
-    0.387,
-    0.384,
+    0.388,
+    0.385,
     1.0,
-    0.179,
-    0.113
+    0.182,
+    0.114
    ],
    [
-    0.134,
-    0.131,
-    0.179,
+    0.135,
+    0.132,
+    0.182,
     1.0,
-    0.079
+    0.08
    ],
    [
-    0.027,
-    0.019,
-    0.113,
-    0.079,
+    0.028,
+    0.02,
+    0.114,
+    0.08,
     1.0
    ]
   ],
-  "portVol": 18.03,
-  "equalWeightVol": 20.13,
+  "portVol": 18.49,
+  "equalWeightVol": 20.37,
   "bounds": [
    0.05,
    0.35
   ],
   "deploy": 1.0,
   "window": {
-   "from": "2016-11-28",
-   "to": "2026-11-25",
-   "days": 2296,
-   "obsPerYear": 229.8,
+   "from": "2016-12-01",
+   "to": "2026-11-27",
+   "days": 2294,
+   "obsPerYear": 229.7,
    "years": 9.99
   },
   "backtest": {
    "sips": 94,
-   "from": "2019-02-07",
-   "to": "2026-11-25",
+   "from": "2019-02-12",
+   "to": "2026-11-27",
    "invested": 470000,
    "monthly": 5000,
    "board": {
-    "multiple": 2.0282,
-    "maxDrawdown": -20.85
+    "multiple": 2.0882,
+    "maxDrawdown": -20.84
    },
    "equal": {
-    "multiple": 2.2936,
-    "maxDrawdown": -37.21
+    "multiple": 2.3552,
+    "maxDrawdown": -37.12
    },
    "solo": {
     "sp500": {
-     "multiple": 1.9786,
+     "multiple": 2.0267,
      "maxDrawdown": -25.68
     },
     "ndx100": {
-     "multiple": 2.2743,
+     "multiple": 2.3526,
      "maxDrawdown": -22.71
     },
     "emxi": {
-     "multiple": 1.5308,
+     "multiple": 1.5824,
      "maxDrawdown": -25.4
     },
     "gold": {
-     "multiple": 2.0565,
+     "multiple": 2.1226,
      "maxDrawdown": -31.29
     },
     "btc": {
-     "multiple": 3.628,
-     "maxDrawdown": -71.32
+     "multiple": 3.6919,
+     "maxDrawdown": -71.3
     }
    },
    "bestSolo": "btc",
@@ -1389,19 +1389,19 @@
  },
  "navs": {
   "Aditya Birla Sun Life Gold ETF": {
-   "nav": 110.3827,
+   "nav": 109.3439,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Aditya Birla Sun Life Silver ETF": {
-   "nav": 153.3324,
+   "nav": 151.5313,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "360 ONE Gold ETF": {
-   "nav": 122.7499,
+   "nav": 121.6147,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ANGEL ONE GOLD ETF": {
    "nav": 11.7427,
@@ -1409,34 +1409,44 @@
    "date": "27-Nov-2026"
   },
   "Axis Gold ETF": {
-   "nav": 104.505,
+   "nav": 103.5271,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Choice Gold ETF": {
-   "nav": 124.6697,
+   "nav": 123.501,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "DSP Gold ETF": {
-   "nav": 12.2032,
+   "nav": 12.089,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Groww Gold ETF": {
-   "nav": 12.2668,
+   "nav": 12.152,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
+  },
+  "HSBC Gold ETF": {
+   "nav": 108.4321,
+   "cat": "gold_etf",
+   "date": "30-Nov-2026"
   },
   "Mirae Asset Gold ETF": {
-   "nav": 122.1337,
+   "nav": 120.9921,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
+  },
+  "Nippon India ETF Gold BeES": {
+   "nav": 102.6711,
+   "cat": "gold_etf",
+   "date": "30-Nov-2026"
   },
   "UTI - Gold Exchange Traded Fund": {
-   "nav": 105.4788,
+   "nav": 104.4796,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Zerodha CASE Gold ETF": {
    "nav": 19.7292,
@@ -1444,9 +1454,9 @@
    "date": "27-Nov-2026"
   },
   "360 ONE Silver ETF": {
-   "nav": 150.8438,
+   "nav": 149.0855,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ANGEL ONE SILVER ETF": {
    "nav": 5.9202,
@@ -1454,34 +1464,39 @@
    "date": "27-Nov-2026"
   },
   "Axis Silver ETF": {
-   "nav": 153.2045,
+   "nav": 151.4273,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "DSP Silver ETF": {
-   "nav": 14.7208,
+   "nav": 14.5448,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Groww Silver ETF": {
-   "nav": 15.0952,
+   "nav": 14.9196,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Mirae Asset Silver ETF": {
-   "nav": 149.9849,
+   "nav": 148.2441,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
+  },
+  "Nippon India Silver ETF": {
+   "nav": 145.1229,
+   "cat": "silver_etf",
+   "date": "30-Nov-2026"
   },
   "quant Silver ETF": {
-   "nav": 15.5906,
+   "nav": 15.4096,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "UTI Silver Exchange Traded Fund": {
-   "nav": 148.3984,
+   "nav": 146.662,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Zerodha CASE Silver ETF": {
    "nav": 15.4914,
@@ -1489,54 +1504,54 @@
    "date": "27-Nov-2026"
   },
   "Aditya Birla Sun Life Silver ETF FOF": {
-   "nav": 23.9353,
+   "nav": 23.506,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ANGEL ONE GOLD ETF FOF": {
-   "nav": 11.442,
+   "nav": 11.3154,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ANGEL ONE SILVER ETF FOF": {
-   "nav": 5.4041,
+   "nav": 5.2956,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Axis Gold and Silver Passive FOF": {
-   "nav": 8.2987,
+   "nav": 8.1753,
    "cat": "combo_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Axis Gold Fund": {
-   "nav": 39.5647,
+   "nav": 39.0679,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Axis Silver Fund of Fund": {
-   "nav": 26.6011,
+   "nav": 26.1257,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Baroda BNP Paribas Gold ETF Fund of Fund": {
-   "nav": 12.559,
+   "nav": 12.4868,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Groww Gold ETF FOF": {
-   "nav": 15.4639,
+   "nav": 15.2509,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Groww Silver ETF FOF": {
-   "nav": 15.1727,
+   "nav": 14.8943,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "HDFC GOLD SILVER PASSIVE FOF": {
-   "nav": 7.7648,
+   "nav": 7.6586,
    "cat": "combo_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "HSBC Gold ETF Fund of Fund": {
    "nav": 8.6821,
@@ -1544,34 +1559,34 @@
    "date": "27-Nov-2026"
   },
   "Invesco India Gold ETF Fund of Fund": {
-   "nav": 36.8659,
+   "nav": 36.3044,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Invesco India Silver ETF Fund of Fund": {
-   "nav": 9.8546,
+   "nav": 9.7538,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Mirae Asset Gold ETF Fund of Fund": {
-   "nav": 15.824,
+   "nav": 15.676,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Mirae Asset Gold Silver Passive FoF": {
-   "nav": 12.776,
+   "nav": 12.604,
    "cat": "combo_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Mirae Asset Silver ETF FOF": {
-   "nav": 6.917,
+   "nav": 6.789,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "quant Silver ETF FOF": {
-   "nav": 10.2106,
+   "nav": 10.0287,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Shriram Gold ETF Passive FOF": {
    "nav": 8.5446,
@@ -1579,244 +1594,229 @@
    "date": "27-Nov-2026"
   },
   "UTI Gold ETF Fund of Fund": {
-   "nav": 24.1081,
+   "nav": 23.8223,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "UTI Silver ETF Fund of Fund": {
-   "nav": 19.7837,
+   "nav": 19.3992,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Zerodha CASE Gold ETF FoF": {
-   "nav": 16.3922,
+   "nav": 16.1844,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Zerodha CASE Silver ETF FoF": {
-   "nav": 13.9773,
+   "nav": 13.7344,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Aditya Birla Sun Life Gold Fund": {
-   "nav": 37.7642,
+   "nav": 37.332,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Bandhan Gold ETF FOF": {
-   "nav": 8.2524,
+   "nav": 8.1278,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Bandhan Silver ETF FOF": {
-   "nav": 5.1216,
+   "nav": 5.0164,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "DSP Gold ETF Fund of Fund": {
-   "nav": 19.8447,
+   "nav": 19.5851,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "DSP Silver ETF Fund of Fund": {
-   "nav": 15.9535,
+   "nav": 15.6745,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Edelweiss Gold and Silver ETF FOF": {
-   "nav": 25.789,
+   "nav": 25.232,
    "cat": "combo_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Edelweiss Gold ETF Fund of Fund": {
-   "nav": 7.885,
+   "nav": 7.6809,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Edelweiss Silver ETF Fund of Fund": {
-   "nav": 6.7483,
+   "nav": 6.6378,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "HDFC Gold ETF Fund of Fund": {
-   "nav": 39.0731,
+   "nav": 38.6274,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "HDFC Silver ETF Fund of Fund": {
-   "nav": 25.5276,
+   "nav": 25.0407,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ICICI Prudential Gold ETF FOF": {
-   "nav": 40.224,
+   "nav": 39.6342,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ICICI Prudential Silver ETF FOF": {
-   "nav": 23.5715,
+   "nav": 23.1495,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Kotak Gold Fund": {
-   "nav": 50.6941,
+   "nav": 50.0418,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Kotak Gold Silver Passive FOF": {
-   "nav": 11.264,
+   "nav": 11.093,
    "cat": "combo_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Kotak Silver ETF Fund of Fund": {
-   "nav": 20.6467,
+   "nav": 20.29,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "LIC MF Gold ETF Fund of Fund": {
-   "nav": 34.175,
+   "nav": 33.9022,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Motilal Oswal Gold and Silver Passive Fund of Funds": {
-   "nav": 23.9488,
+   "nav": 23.61,
    "cat": "combo_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Nippon India Gold Savings Fund": {
-   "nav": 50.0102,
+   "nav": 49.3545,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Nippon India Silver ETF FOF": {
-   "nav": 23.4886,
+   "nav": 23.0695,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Quantum Gold ETF FOF": {
-   "nav": 48.0591,
+   "nav": 47.4212,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "SBI GOLD FUND": {
-   "nav": 38.3191,
+   "nav": 37.8138,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "SBI Silver ETF Fund of Fund": {
-   "nav": 16.5138,
+   "nav": 16.213,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Tata Gold ETF Fund of Fund": {
-   "nav": 19.2979,
+   "nav": 19.0764,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Tata Silver ETF Fund of Fund": {
-   "nav": 20.3595,
+   "nav": 19.9686,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "The Wealth Company Gold ETF FOF": {
-   "nav": 8.0286,
+   "nav": 7.9109,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Union Gold ETF Fund of Fund": {
-   "nav": 14.4249,
+   "nav": 14.1689,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Edelweiss Gold ETF": {
-   "nav": 125.5532,
+   "nav": 124.3819,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "HDFC Gold ETF": {
-   "nav": 107.1372,
+   "nav": 106.1264,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
-  },
-  "HSBC Gold ETF": {
-   "nav": 109.4469,
-   "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ICICI Prudential Gold ETF": {
-   "nav": 107.4875,
+   "nav": 106.4786,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "KOTAK GOLD ETF": {
-   "nav": 104.6809,
+   "nav": 103.694,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "LIC MF Gold Exchange Traded Fund": {
-   "nav": 113.1315,
+   "nav": 112.07,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Motilal Oswal Gold ETF": {
-   "nav": 124.2867,
+   "nav": 123.1297,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
-  },
-  "Nippon India ETF Gold BeES": {
-   "nav": 103.6487,
-   "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Quantum Gold ETF": {
-   "nav": 103.8668,
+   "nav": 102.8833,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Tata Gold Exchange Traded Fund": {
-   "nav": 12.2161,
+   "nav": 12.1023,
    "cat": "gold_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Union Gold ETF": {
-   "nav": 123.0397,
+   "nav": 121.896,
    "cat": "gold_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Edelweiss Silver ETF": {
-   "nav": 153.9109,
+   "nav": 152.125,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "HDFC Silver ETF": {
-   "nav": 147.1822,
+   "nav": 145.4742,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "ICICI PRUDENTIAL SILVER ETF": {
-   "nav": 153.0052,
+   "nav": 151.203,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Kotak Silver ETF": {
-   "nav": 14.8985,
+   "nav": 14.7235,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Motilal Oswal Silver ETF": {
-   "nav": 152.5638,
+   "nav": 150.8005,
    "cat": "silver_etf",
-   "date": "27-Nov-2026"
-  },
-  "Nippon India Silver ETF": {
-   "nav": 146.8426,
-   "cat": "silver_etf",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   },
   "Tata Silver Exchange Traded Fund": {
-   "nav": 15.0043,
+   "nav": 14.8313,
    "cat": "silver_fof",
-   "date": "27-Nov-2026"
+   "date": "30-Nov-2026"
   }
  },
  "spark": {
