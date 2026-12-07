@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06T17:22:25+00:00",
- "generatedIst": "06 Dec 2026, 22:52 IST",
+ "generatedAt": "2026-12-07T11:55:46+00:00",
+ "generatedIst": "07 Dec 2026, 17:25 IST",
  "asOfFix": "2026-12-04",
  "history": {
   "from": "1968-04-01",
@@ -14,11 +14,11 @@
  },
  "gold": {
   "usdOz": 3790.45,
-  "liveUsdOz": 3795.15,
+  "liveUsdOz": 3771.88,
   "inr": {
-   "parity": 11345.13,
-   "withDuty": 13046.9,
-   "withGst": 13438.31
+   "parity": 11275.57,
+   "withDuty": 12966.9,
+   "withGst": 13355.91
   },
   "last": 3790.4474,
   "sma50": 3967.13,
@@ -36,11 +36,11 @@
  },
  "silver": {
   "usdOz": 46.24,
-  "liveUsdOz": 46.3535,
+  "liveUsdOz": 45.6645,
   "inr": {
-   "parity": 138.57,
-   "withDuty": 159.35,
-   "withGst": 164.13
+   "parity": 136.51,
+   "withDuty": 156.98,
+   "withGst": 161.69
   },
   "last": 46.24,
   "sma50": 52.55,
@@ -58,7 +58,7 @@
  },
  "gsr": {
   "value": 81.973,
-  "liveValue": 81.874,
+  "liveValue": 82.6,
   "windowYears": 30,
   "percentile": 0.8403,
   "robustZ": 0.923,
