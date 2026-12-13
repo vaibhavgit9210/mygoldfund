@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T00:27:51+00:00",
- "generatedIst": "13 Dec 2026, 05:57 IST",
+ "generatedAt": "2026-12-13T16:27:39+00:00",
+ "generatedIst": "13 Dec 2026, 21:57 IST",
  "asOfFix": "2026-12-11",
  "history": {
   "from": "1968-04-01",
@@ -941,49 +941,49 @@
  },
  "indiaPremium": {
   "gold": {
-   "premium": -1.96,
-   "percentile": 0.3325,
-   "avg90": -3.16,
-   "spread": 1.93,
+   "premium": -2.98,
+   "percentile": 0.2547,
+   "avg90": -3.13,
+   "spread": 1.92,
    "sources": [
     {
      "source": "GOLDBEES",
-     "premium": -2.92,
-     "percentile": 0.2497,
-     "avg90": -4.07,
-     "days": 2416,
+     "premium": -3.94,
+     "percentile": 0.219,
+     "avg90": -4.05,
+     "days": 2417,
      "from": "2016-11-07"
     },
     {
      "source": "ICICI Gold ETF",
-     "premium": -0.99,
-     "percentile": 0.4153,
-     "avg90": -2.24,
-     "days": 1990,
+     "premium": -2.02,
+     "percentile": 0.2905,
+     "avg90": -2.22,
+     "days": 1991,
      "from": "2018-07-03"
     }
    ]
   },
   "silver": {
-   "premium": 4.63,
-   "percentile": 0.9511,
-   "avg90": 1.54,
-   "spread": 0.1,
+   "premium": 1.57,
+   "percentile": 0.6743,
+   "avg90": 1.5,
+   "spread": 0.12,
    "sources": [
     {
      "source": "Nippon Silver ETF",
-     "premium": 4.68,
-     "percentile": 0.941,
-     "avg90": 1.53,
-     "days": 1170,
+     "premium": 1.63,
+     "percentile": 0.6359,
+     "avg90": 1.49,
+     "days": 1171,
      "from": "2022-02-04"
     },
     {
      "source": "ICICI Silver ETF",
-     "premium": 4.58,
-     "percentile": 0.9612,
-     "avg90": 1.56,
-     "days": 1162,
+     "premium": 1.51,
+     "percentile": 0.7126,
+     "avg90": 1.51,
+     "days": 1163,
      "from": "2022-01-25"
     }
    ]
