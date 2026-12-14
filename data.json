@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T16:27:39+00:00",
- "generatedIst": "13 Dec 2026, 21:57 IST",
+ "generatedAt": "2026-12-14T00:00:15+00:00",
+ "generatedIst": "14 Dec 2026, 05:30 IST",
  "asOfFix": "2026-12-11",
  "history": {
   "from": "1968-04-01",
@@ -14,11 +14,11 @@
  },
  "gold": {
   "usdOz": 3729.42,
-  "liveUsdOz": 3731.42,
+  "liveUsdOz": 3738.8,
   "inr": {
-   "parity": 11087.44,
-   "withDuty": 12750.55,
-   "withGst": 13133.07
+   "parity": 11109.37,
+   "withDuty": 12775.77,
+   "withGst": 13159.04
   },
   "last": 3729.4187,
   "sma50": 3924.26,
@@ -36,11 +36,11 @@
  },
  "silver": {
   "usdOz": 43.7461,
-  "liveUsdOz": 43.8455,
+  "liveUsdOz": 44.0,
   "inr": {
-   "parity": 130.28,
-   "withDuty": 149.82,
-   "withGst": 154.32
+   "parity": 130.74,
+   "withDuty": 150.35,
+   "withGst": 154.86
   },
   "last": 43.7461,
   "sma50": 50.85,
@@ -58,7 +58,7 @@
  },
  "gsr": {
   "value": 85.251,
-  "liveValue": 85.104,
+  "liveValue": 84.973,
   "windowYears": 30,
   "percentile": 0.8981,
   "robustZ": 1.1,
@@ -1004,15 +1004,15 @@
     "name": "India large cap",
     "short": "Nifty 50",
     "what": "The Nifty 50, through an index fund. Measured off UTI's direct plan NAV.",
-    "weight": 0.2075,
+    "weight": 0.2065,
     "riskShare": 0.1667,
-    "vol": 16.67,
-    "volEwma": 15.77,
+    "vol": 16.58,
+    "volEwma": 15.57,
     "volLong": 17.53,
     "avgCorr": 0.336,
-    "ret1y": -0.37,
-    "mom12_1": -2.26,
-    "ddFromHigh": -1.66,
+    "ret1y": 1.07,
+    "mom12_1": -2.59,
+    "ddFromHigh": -0.88,
     "source": "AMFI NAV via mfapi.in, scheme 120716"
    },
    {
@@ -1022,13 +1022,13 @@
     "what": "The Nifty Midcap 150. Higher beta than the Nifty and the usual way an Indian portfolio reaches for growth at home.",
     "weight": 0.2195,
     "riskShare": 0.1667,
-    "vol": 15.89,
-    "volEwma": 13.07,
+    "vol": 15.73,
+    "volEwma": 12.68,
     "volLong": 18.27,
-    "avgCorr": 0.33,
-    "ret1y": 2.63,
-    "mom12_1": 0.53,
-    "ddFromHigh": -3.32,
+    "avgCorr": 0.329,
+    "ret1y": 3.56,
+    "mom12_1": 1.29,
+    "ddFromHigh": -3.19,
     "source": "AMFI NAV via mfapi.in, scheme 147621"
    },
    {
@@ -1036,15 +1036,15 @@
     "name": "US large cap",
     "short": "S&P 500",
     "what": "The S&P 500, converted to rupees. The single most widely held equity index on earth.",
-    "weight": 0.138,
+    "weight": 0.1394,
     "riskShare": 0.1667,
-    "vol": 23.83,
-    "volEwma": 27.58,
-    "volLong": 19.37,
-    "avgCorr": 0.37,
-    "ret1y": 5.7,
-    "mom12_1": 21.44,
-    "ddFromHigh": -13.48,
+    "vol": 23.35,
+    "volEwma": 26.74,
+    "volLong": 19.36,
+    "avgCorr": 0.369,
+    "ret1y": 5.62,
+    "mom12_1": 23.09,
+    "ddFromHigh": -13.57,
     "source": "FRED SP500, converted to rupees"
    },
    {
@@ -1052,15 +1052,15 @@
     "name": "US tech",
     "short": "Nasdaq 100",
     "what": "The Nasdaq 100, converted to rupees. Concentrated in a handful of very large technology companies.",
-    "weight": 0.1027,
+    "weight": 0.1037,
     "riskShare": 0.1667,
-    "vol": 33.14,
-    "volEwma": 39.91,
+    "vol": 32.49,
+    "volEwma": 38.83,
     "volLong": 24.57,
     "avgCorr": 0.349,
-    "ret1y": 5.97,
-    "mom12_1": 21.91,
-    "ddFromHigh": -20.03,
+    "ret1y": 6.42,
+    "mom12_1": 24.67,
+    "ddFromHigh": -19.32,
     "source": "FRED NASDAQ100, converted to rupees"
    },
    {
@@ -1068,15 +1068,15 @@
     "name": "Emerging ex India",
     "short": "EM ex India",
     "what": "China, Taiwan, Korea and Brazil, through an Indian feeder fund. Cheap on valuation for years, and still cheap.",
-    "weight": 0.1449,
+    "weight": 0.1413,
     "riskShare": 0.1667,
-    "vol": 21.96,
-    "volEwma": 25.11,
-    "volLong": 18.26,
+    "vol": 22.29,
+    "volEwma": 25.69,
+    "volLong": 18.27,
     "avgCorr": 0.387,
-    "ret1y": 7.1,
-    "mom12_1": 21.79,
-    "ddFromHigh": -23.62,
+    "ret1y": 6.2,
+    "mom12_1": 19.09,
+    "ddFromHigh": -25.29,
     "source": "AMFI NAV via mfapi.in, scheme 119779"
    },
    {
@@ -1084,15 +1084,15 @@
     "name": "Gold",
     "short": "Gold",
     "what": "The same LBMA gold the other two boards are built on, in rupees per gram.",
-    "weight": 0.1874,
+    "weight": 0.1896,
     "riskShare": 0.1667,
-    "vol": 24.06,
-    "volEwma": 28.91,
+    "vol": 23.53,
+    "volEwma": 28.04,
     "volLong": 17.93,
     "avgCorr": 0.154,
-    "ret1y": -11.91,
-    "mom12_1": 1.91,
-    "ddFromHigh": -30.56,
+    "ret1y": -12.33,
+    "mom12_1": 1.18,
+    "ddFromHigh": -30.63,
     "source": "LBMA gold PM fix, rupees per gram"
    }
   ],
@@ -1102,14 +1102,14 @@
     0.734,
     0.232,
     0.174,
-    0.442,
+    0.441,
     0.097
    ],
    [
     0.734,
     1.0,
     0.21,
-    0.17,
+    0.169,
     0.416,
     0.117
    ],
@@ -1123,17 +1123,17 @@
    ],
    [
     0.174,
-    0.17,
+    0.169,
     0.81,
     1.0,
-    0.426,
+    0.425,
     0.166
    ],
    [
-    0.442,
+    0.441,
     0.416,
     0.429,
-    0.426,
+    0.425,
     1.0,
     0.222
    ],
@@ -1146,8 +1146,8 @@
     1.0
    ]
   ],
-  "portVol": 13.83,
-  "equalWeightVol": 15.07,
+  "portVol": 13.69,
+  "equalWeightVol": 14.9,
   "bounds": [
    0.05,
    0.35
@@ -1155,48 +1155,48 @@
   "deploy": 1.0,
   "window": {
    "from": "2019-09-11",
-   "to": "2026-12-10",
-   "days": 1668,
+   "to": "2026-12-11",
+   "days": 1669,
    "obsPerYear": 230.2,
    "years": 7.25
   },
   "backtest": {
    "sips": 63,
    "from": "2021-10-29",
-   "to": "2026-12-10",
+   "to": "2026-12-11",
    "invested": 315000,
    "monthly": 5000,
    "board": {
-    "multiple": 1.5215,
+    "multiple": 1.5197,
     "maxDrawdown": -12.94
    },
    "equal": {
-    "multiple": 1.5018,
+    "multiple": 1.5005,
     "maxDrawdown": -12.12
    },
    "solo": {
     "nifty50": {
-     "multiple": 1.2606,
+     "multiple": 1.2705,
      "maxDrawdown": -12.66
     },
     "midcap150": {
-     "multiple": 1.4242,
+     "multiple": 1.426,
      "maxDrawdown": -16.2
     },
     "sp500": {
-     "multiple": 1.5245,
+     "multiple": 1.5228,
      "maxDrawdown": -16.58
     },
     "ndx100": {
-     "multiple": 1.6617,
+     "multiple": 1.6765,
      "maxDrawdown": -22.36
     },
     "emxi": {
-     "multiple": 1.4093,
+     "multiple": 1.3786,
      "maxDrawdown": -22.4
     },
     "gold": {
-     "multiple": 1.7302,
+     "multiple": 1.7287,
      "maxDrawdown": -28.62
     }
    },
