@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T21:59:13+00:00",
- "generatedIst": "16 Dec 2026, 03:29 IST",
+ "generatedAt": "2026-12-16T03:51:31+00:00",
+ "generatedIst": "16 Dec 2026, 09:21 IST",
  "asOfFix": "2026-12-14",
  "history": {
   "from": "1968-04-01",
@@ -14,11 +14,11 @@
  },
  "gold": {
   "usdOz": 3713.65,
-  "liveUsdOz": 3704.01,
+  "liveUsdOz": 3685.53,
   "inr": {
-   "parity": 10955.98,
-   "withDuty": 12599.37,
-   "withGst": 12977.35
+   "parity": 10901.31,
+   "withDuty": 12536.51,
+   "withGst": 12912.61
   },
   "last": 3713.6453,
   "sma50": 3915.78,
@@ -36,11 +36,11 @@
  },
  "silver": {
   "usdOz": 43.0585,
-  "liveUsdOz": 42.8085,
+  "liveUsdOz": 42.534,
   "inr": {
-   "parity": 126.62,
-   "withDuty": 145.62,
-   "withGst": 149.98
+   "parity": 125.81,
+   "withDuty": 144.68,
+   "withGst": 149.02
   },
   "last": 43.0585,
   "sma50": 50.5,
@@ -58,7 +58,7 @@
  },
  "gsr": {
   "value": 86.247,
-  "liveValue": 86.525,
+  "liveValue": 86.649,
   "windowYears": 30,
   "percentile": 0.9165,
   "robustZ": 1.152,
@@ -1404,9 +1404,9 @@
    "date": "15-Dec-2026"
   },
   "ANGEL ONE GOLD ETF": {
-   "nav": 11.6972,
+   "nav": 11.7214,
    "cat": "gold_etf",
-   "date": "14-Dec-2026"
+   "date": "15-Dec-2026"
   },
   "Axis Gold ETF": {
    "nav": 104.3115,
@@ -1449,9 +1449,9 @@
    "date": "15-Dec-2026"
   },
   "Zerodha CASE Gold ETF": {
-   "nav": 19.6496,
+   "nav": 19.6915,
    "cat": "gold_etf",
-   "date": "14-Dec-2026"
+   "date": "15-Dec-2026"
   },
   "360 ONE Silver ETF": {
    "nav": 145.3041,
@@ -1459,9 +1459,9 @@
    "date": "15-Dec-2026"
   },
   "ANGEL ONE SILVER ETF": {
-   "nav": 5.7223,
+   "nav": 5.7067,
    "cat": "silver_etf",
-   "date": "14-Dec-2026"
+   "date": "15-Dec-2026"
   },
   "Axis Silver ETF": {
    "nav": 147.6076,
@@ -1499,9 +1499,9 @@
    "date": "15-Dec-2026"
   },
   "Zerodha CASE Silver ETF": {
-   "nav": 14.9554,
+   "nav": 14.9211,
    "cat": "silver_etf",
-   "date": "14-Dec-2026"
+   "date": "15-Dec-2026"
   },
   "Aditya Birla Sun Life Silver ETF FOF": {
    "nav": 22.8641,
@@ -1554,9 +1554,9 @@
    "date": "15-Dec-2026"
   },
   "HSBC Gold ETF Fund of Fund": {
-   "nav": 8.6462,
+   "nav": 8.6509,
    "cat": "gold_fof",
-   "date": "14-Dec-2026"
+   "date": "15-Dec-2026"
   },
   "Invesco India Gold ETF Fund of Fund": {
    "nav": 36.6865,
@@ -1589,9 +1589,9 @@
    "date": "15-Dec-2026"
   },
   "Shriram Gold ETF Passive FOF": {
-   "nav": 8.5053,
+   "nav": 8.5149,
    "cat": "gold_fof",
-   "date": "14-Dec-2026"
+   "date": "15-Dec-2026"
   },
   "UTI Gold ETF Fund of Fund": {
    "nav": 24.039,
@@ -3277,7 +3277,7 @@
    ],
    [
     "2026-12-14",
-    43.058
+    43.059
    ]
   ]
  },
