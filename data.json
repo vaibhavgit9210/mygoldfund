@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T08:38:43+00:00",
- "generatedIst": "18 Dec 2026, 14:08 IST",
+ "generatedAt": "2026-12-18T15:12:48+00:00",
+ "generatedIst": "18 Dec 2026, 20:42 IST",
  "asOfFix": "2026-12-17",
  "history": {
   "from": "1968-04-01",
@@ -14,11 +14,11 @@
  },
  "gold": {
   "usdOz": 3671.64,
-  "liveUsdOz": 3670.03,
+  "liveUsdOz": 3636.4,
   "inr": {
-   "parity": 10890.87,
-   "withDuty": 12524.49,
-   "withGst": 12900.23
+   "parity": 10791.07,
+   "withDuty": 12409.73,
+   "withGst": 12782.02
   },
   "last": 3671.6401,
   "sma50": 3888.34,
@@ -36,11 +36,11 @@
  },
  "silver": {
   "usdOz": 42.7396,
-  "liveUsdOz": 42.648,
+  "liveUsdOz": 42.3875,
   "inr": {
-   "parity": 126.56,
-   "withDuty": 145.54,
-   "withGst": 149.91
+   "parity": 125.79,
+   "withDuty": 144.65,
+   "withGst": 148.99
   },
   "last": 42.7396,
   "sma50": 49.44,
@@ -58,7 +58,7 @@
  },
  "gsr": {
   "value": 85.907,
-  "liveValue": 86.054,
+  "liveValue": 85.789,
   "windowYears": 30,
   "percentile": 0.9112,
   "robustZ": 1.134,
@@ -1004,15 +1004,15 @@
     "name": "India large cap",
     "short": "Nifty 50",
     "what": "The Nifty 50, through an index fund. Measured off UTI's direct plan NAV.",
-    "weight": 0.2063,
+    "weight": 0.21,
     "riskShare": 0.1667,
-    "vol": 16.12,
-    "volEwma": 14.59,
-    "volLong": 17.52,
+    "vol": 15.92,
+    "volEwma": 14.15,
+    "volLong": 17.51,
     "avgCorr": 0.335,
-    "ret1y": -0.34,
-    "mom12_1": -1.1,
-    "ddFromHigh": -1.86,
+    "ret1y": -1.15,
+    "mom12_1": -2.93,
+    "ddFromHigh": -1.89,
     "source": "AMFI NAV via mfapi.in, scheme 120716"
    },
    {
@@ -1020,15 +1020,15 @@
     "name": "India midcap",
     "short": "Nifty Midcap 150",
     "what": "The Nifty Midcap 150. Higher beta than the Nifty and the usual way an Indian portfolio reaches for growth at home.",
-    "weight": 0.2176,
+    "weight": 0.2204,
     "riskShare": 0.1667,
-    "vol": 15.4,
-    "volEwma": 11.87,
-    "volLong": 18.26,
+    "vol": 15.28,
+    "volEwma": 11.56,
+    "volLong": 18.25,
     "avgCorr": 0.329,
-    "ret1y": 2.01,
-    "mom12_1": 2.01,
-    "ddFromHigh": -3.87,
+    "ret1y": 1.46,
+    "mom12_1": -0.43,
+    "ddFromHigh": -3.6,
     "source": "AMFI NAV via mfapi.in, scheme 147621"
    },
    {
@@ -1036,15 +1036,15 @@
     "name": "US large cap",
     "short": "S&P 500",
     "what": "The S&P 500, converted to rupees. The single most widely held equity index on earth.",
-    "weight": 0.1381,
+    "weight": 0.1317,
     "riskShare": 0.1667,
-    "vol": 22.86,
-    "volEwma": 25.89,
-    "volLong": 19.37,
+    "vol": 24.11,
+    "volEwma": 28.04,
+    "volLong": 19.4,
     "avgCorr": 0.37,
-    "ret1y": 4.78,
-    "mom12_1": 13.7,
-    "ddFromHigh": -14.99,
+    "ret1y": 7.72,
+    "mom12_1": 12.61,
+    "ddFromHigh": -12.09,
     "source": "FRED SP500, converted to rupees"
    },
    {
@@ -1052,15 +1052,15 @@
     "name": "US tech",
     "short": "Nasdaq 100",
     "what": "The Nasdaq 100, converted to rupees. Concentrated in a handful of very large technology companies.",
-    "weight": 0.1044,
+    "weight": 0.0999,
     "riskShare": 0.1667,
-    "vol": 31.35,
-    "volEwma": 36.91,
-    "volLong": 24.57,
+    "vol": 32.93,
+    "volEwma": 39.53,
+    "volLong": 24.62,
     "avgCorr": 0.349,
-    "ret1y": 6.36,
-    "mom12_1": 13.11,
-    "ddFromHigh": -19.78,
+    "ret1y": 10.82,
+    "mom12_1": 12.55,
+    "ddFromHigh": -16.07,
     "source": "FRED NASDAQ100, converted to rupees"
    },
    {
@@ -1068,15 +1068,15 @@
     "name": "Emerging ex India",
     "short": "EM ex India",
     "what": "China, Taiwan, Korea and Brazil, through an Indian feeder fund. Cheap on valuation for years, and still cheap.",
-    "weight": 0.1426,
+    "weight": 0.1419,
     "riskShare": 0.1667,
-    "vol": 21.44,
-    "volEwma": 24.21,
-    "volLong": 18.27,
+    "vol": 21.64,
+    "volEwma": 24.55,
+    "volLong": 18.28,
     "avgCorr": 0.387,
-    "ret1y": 3.57,
-    "mom12_1": 13.89,
-    "ddFromHigh": -26.87,
+    "ret1y": 5.15,
+    "mom12_1": 11.08,
+    "ddFromHigh": -25.44,
     "source": "AMFI NAV via mfapi.in, scheme 119779"
    },
    {
@@ -1084,15 +1084,15 @@
     "name": "Gold",
     "short": "Gold",
     "what": "The same LBMA gold the other two boards are built on, in rupees per gram.",
-    "weight": 0.191,
+    "weight": 0.1961,
     "riskShare": 0.1667,
-    "vol": 22.67,
-    "volEwma": 26.58,
+    "vol": 22.2,
+    "volEwma": 25.77,
     "volLong": 17.93,
     "avgCorr": 0.154,
-    "ret1y": -12.86,
-    "mom12_1": -4.03,
-    "ddFromHigh": -31.77,
+    "ret1y": -14.51,
+    "mom12_1": -5.64,
+    "ddFromHigh": -31.79,
     "source": "LBMA gold PM fix, rupees per gram"
    }
   ],
@@ -1100,7 +1100,7 @@
    [
     1.0,
     0.734,
-    0.232,
+    0.231,
     0.173,
     0.441,
     0.097
@@ -1110,30 +1110,30 @@
     1.0,
     0.21,
     0.169,
-    0.416,
+    0.415,
     0.117
    ],
    [
-    0.232,
+    0.231,
     0.21,
     1.0,
-    0.81,
-    0.429,
+    0.811,
+    0.43,
     0.167
    ],
    [
     0.173,
     0.169,
-    0.81,
+    0.811,
     1.0,
-    0.425,
+    0.426,
     0.167
    ],
    [
     0.441,
-    0.416,
-    0.429,
-    0.425,
+    0.415,
+    0.43,
+    0.426,
     1.0,
     0.223
    ],
@@ -1146,8 +1146,8 @@
     1.0
    ]
   ],
-  "portVol": 13.29,
-  "equalWeightVol": 14.44,
+  "portVol": 13.36,
+  "equalWeightVol": 14.78,
   "bounds": [
    0.05,
    0.35
@@ -1155,52 +1155,52 @@
   "deploy": 1.0,
   "window": {
    "from": "2019-09-11",
-   "to": "2026-12-16",
-   "days": 1672,
+   "to": "2026-12-17",
+   "days": 1673,
    "obsPerYear": 230.2,
-   "years": 7.26
+   "years": 7.27
   },
   "backtest": {
    "sips": 63,
    "from": "2021-10-29",
-   "to": "2026-12-16",
+   "to": "2026-12-17",
    "invested": 315000,
    "monthly": 5000,
    "board": {
-    "multiple": 1.4995,
+    "multiple": 1.5204,
     "maxDrawdown": -12.94
    },
    "equal": {
-    "multiple": 1.4814,
+    "multiple": 1.5077,
     "maxDrawdown": -12.12
    },
    "solo": {
     "nifty50": {
-     "multiple": 1.258,
+     "multiple": 1.2577,
      "maxDrawdown": -12.66
     },
     "midcap150": {
-     "multiple": 1.416,
+     "multiple": 1.4199,
      "maxDrawdown": -16.2
     },
     "sp500": {
-     "multiple": 1.4978,
+     "multiple": 1.5489,
      "maxDrawdown": -16.58
     },
     "ndx100": {
-     "multiple": 1.6669,
+     "multiple": 1.7439,
      "maxDrawdown": -22.36
     },
     "emxi": {
-     "multiple": 1.3494,
+     "multiple": 1.3759,
      "maxDrawdown": -22.82
     },
     "gold": {
-     "multiple": 1.7003,
+     "multiple": 1.6997,
      "maxDrawdown": -28.62
     }
    },
-   "bestSolo": "gold",
+   "bestSolo": "ndx100",
    "boardBeatEqual": true,
    "boardBeatEverySoloDrawdown": false
   }
@@ -1414,9 +1414,9 @@
    "date": "17-Dec-2026"
   },
   "Choice Gold ETF": {
-   "nav": 124.0508,
+   "nav": 123.2774,
    "cat": "gold_etf",
-   "date": "17-Dec-2026"
+   "date": "18-Dec-2026"
   },
   "DSP Gold ETF": {
    "nav": 12.1427,
@@ -1764,9 +1764,9 @@
    "date": "17-Dec-2026"
   },
   "LIC MF Gold Exchange Traded Fund": {
-   "nav": 112.5744,
+   "nav": 111.8727,
    "cat": "gold_fof",
-   "date": "17-Dec-2026"
+   "date": "18-Dec-2026"
   },
   "Motilal Oswal Gold ETF": {
    "nav": 123.6697,
