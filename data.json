@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T09:26:57+00:00",
- "generatedIst": "21 Dec 2026, 14:56 IST",
+ "generatedAt": "2026-12-21T18:06:31+00:00",
+ "generatedIst": "21 Dec 2026, 23:36 IST",
  "asOfFix": "2026-12-18",
  "history": {
   "from": "1968-04-01",
@@ -8,17 +8,17 @@
   "lbmaTo": "2025-04-07"
  },
  "fx": {
-  "usdinr": 92.31,
-  "date": "2026-12-18",
+  "usdinr": 92.38,
+  "date": "2026-12-21",
   "source": "frankfurter.dev (ECB)"
  },
  "gold": {
   "usdOz": 3653.98,
-  "liveUsdOz": 3644.6,
+  "liveUsdOz": 3622.74,
   "inr": {
-   "parity": 10816.57,
-   "withDuty": 12439.06,
-   "withGst": 12812.23
+   "parity": 10759.85,
+   "withDuty": 12373.83,
+   "withGst": 12745.04
   },
   "last": 3653.9825,
   "sma50": 3877.44,
@@ -36,11 +36,11 @@
  },
  "silver": {
   "usdOz": 42.82,
-  "liveUsdOz": 42.768,
+  "liveUsdOz": 42.112,
   "inr": {
-   "parity": 126.93,
-   "withDuty": 145.97,
-   "withGst": 150.35
+   "parity": 125.08,
+   "withDuty": 143.84,
+   "withGst": 148.15
   },
   "last": 42.82,
   "sma50": 49.09,
@@ -58,7 +58,7 @@
  },
  "gsr": {
   "value": 85.334,
-  "liveValue": 85.218,
+  "liveValue": 86.026,
   "windowYears": 30,
   "percentile": 0.8999,
   "robustZ": 1.104,
@@ -1261,19 +1261,19 @@
  },
  "navs": {
   "Aditya Birla Sun Life Gold ETF": {
-   "nav": 109.1505,
+   "nav": 109.1096,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Aditya Birla Sun Life Silver ETF": {
-   "nav": 146.8551,
+   "nav": 147.1285,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "360 ONE Gold ETF": {
-   "nav": 121.4044,
+   "nav": 121.3599,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ANGEL ONE GOLD ETF": {
    "nav": 11.6139,
@@ -1281,44 +1281,44 @@
    "date": "18-Dec-2026"
   },
   "Axis Gold ETF": {
-   "nav": 103.3497,
+   "nav": 103.3119,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Choice Gold ETF": {
-   "nav": 123.2774,
+   "nav": 123.2307,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "DSP Gold ETF": {
-   "nav": 12.0672,
+   "nav": 12.0627,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Groww Gold ETF": {
-   "nav": 12.1302,
+   "nav": 12.1254,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "HSBC Gold ETF": {
-   "nav": 108.2351,
+   "nav": 108.1937,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Mirae Asset Gold ETF": {
-   "nav": 120.783,
+   "nav": 120.7389,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Nippon India ETF Gold BeES": {
-   "nav": 102.4703,
+   "nav": 102.4288,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "UTI - Gold Exchange Traded Fund": {
-   "nav": 104.2877,
+   "nav": 104.2472,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Zerodha CASE Gold ETF": {
    "nav": 19.5077,
@@ -1326,9 +1326,9 @@
    "date": "18-Dec-2026"
   },
   "360 ONE Silver ETF": {
-   "nav": 144.5001,
+   "nav": 144.7674,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ANGEL ONE SILVER ETF": {
    "nav": 5.6758,
@@ -1336,39 +1336,39 @@
    "date": "18-Dec-2026"
   },
   "Axis Silver ETF": {
-   "nav": 146.7951,
+   "nav": 147.0647,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "DSP Silver ETF": {
-   "nav": 14.0887,
+   "nav": 14.1152,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Groww Silver ETF": {
-   "nav": 14.4608,
+   "nav": 14.4872,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Mirae Asset Silver ETF": {
-   "nav": 143.7018,
+   "nav": 143.9664,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Nippon India Silver ETF": {
-   "nav": 140.6322,
+   "nav": 140.8902,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "quant Silver ETF": {
-   "nav": 14.9388,
+   "nav": 14.9659,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "UTI Silver Exchange Traded Fund": {
-   "nav": 142.1172,
+   "nav": 142.3772,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Zerodha CASE Silver ETF": {
    "nav": 14.8381,
@@ -1376,54 +1376,54 @@
    "date": "18-Dec-2026"
   },
   "Aditya Birla Sun Life Silver ETF FOF": {
-   "nav": 22.7928,
+   "nav": 22.8746,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ANGEL ONE GOLD ETF FOF": {
-   "nav": 11.2852,
+   "nav": 11.2947,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ANGEL ONE SILVER ETF FOF": {
-   "nav": 5.1511,
+   "nav": 5.1691,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Axis Gold and Silver Passive FOF": {
-   "nav": 8.061,
+   "nav": 8.0731,
    "cat": "combo_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Axis Gold Fund": {
-   "nav": 39.0621,
+   "nav": 39.0455,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Axis Silver Fund of Fund": {
-   "nav": 25.2996,
+   "nav": 25.4012,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Baroda BNP Paribas Gold ETF Fund of Fund": {
-   "nav": 12.4347,
+   "nav": 12.4655,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Groww Gold ETF FOF": {
-   "nav": 15.2398,
+   "nav": 15.2397,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Groww Silver ETF FOF": {
-   "nav": 14.4548,
+   "nav": 14.5127,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "HDFC GOLD SILVER PASSIVE FOF": {
-   "nav": 7.5821,
+   "nav": 7.5966,
    "cat": "combo_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "HSBC Gold ETF Fund of Fund": {
    "nav": 8.568,
@@ -1431,34 +1431,34 @@
    "date": "18-Dec-2026"
   },
   "Invesco India Gold ETF Fund of Fund": {
-   "nav": 36.2373,
+   "nav": 36.2871,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Invesco India Silver ETF Fund of Fund": {
-   "nav": 9.2964,
+   "nav": 9.3141,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Mirae Asset Gold ETF Fund of Fund": {
-   "nav": 15.645,
+   "nav": 15.66,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Mirae Asset Gold Silver Passive FoF": {
-   "nav": 12.413,
+   "nav": 12.45,
    "cat": "combo_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Mirae Asset Silver ETF FOF": {
-   "nav": 6.577,
+   "nav": 6.613,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "quant Silver ETF FOF": {
-   "nav": 9.6392,
+   "nav": 9.6769,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Shriram Gold ETF Passive FOF": {
    "nav": 8.4372,
@@ -1466,49 +1466,49 @@
    "date": "18-Dec-2026"
   },
   "UTI Gold ETF Fund of Fund": {
-   "nav": 23.7864,
+   "nav": 23.8435,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "UTI Silver ETF Fund of Fund": {
-   "nav": 18.8046,
+   "nav": 18.8866,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Zerodha CASE Gold ETF FoF": {
-   "nav": 16.1656,
+   "nav": 16.1653,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Zerodha CASE Silver ETF FoF": {
-   "nav": 13.3012,
+   "nav": 13.3639,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Aditya Birla Sun Life Gold Fund": {
-   "nav": 37.3457,
+   "nav": 37.3485,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Bandhan Gold ETF FOF": {
-   "nav": 8.1421,
+   "nav": 8.1158,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Bandhan Silver ETF FOF": {
-   "nav": 4.8657,
+   "nav": 4.8896,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "DSP Gold ETF Fund of Fund": {
-   "nav": 19.5185,
+   "nav": 19.5504,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "DSP Silver ETF Fund of Fund": {
-   "nav": 15.1344,
+   "nav": 15.2201,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Edelweiss Gold and Silver ETF FOF": {
    "nav": 24.9,
@@ -1526,24 +1526,24 @@
    "date": "18-Dec-2026"
   },
   "HDFC Gold ETF Fund of Fund": {
-   "nav": 38.613,
+   "nav": 38.6233,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "HDFC Silver ETF Fund of Fund": {
-   "nav": 24.2236,
+   "nav": 24.3664,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ICICI Prudential Gold ETF FOF": {
-   "nav": 39.6372,
+   "nav": 39.6592,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ICICI Prudential Silver ETF FOF": {
-   "nav": 22.4216,
+   "nav": 22.5122,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Kotak Gold Fund": {
    "nav": 49.9963,
@@ -1561,74 +1561,74 @@
    "date": "18-Dec-2026"
   },
   "LIC MF Gold ETF Fund of Fund": {
-   "nav": 33.8672,
+   "nav": 33.8965,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Motilal Oswal Gold and Silver Passive Fund of Funds": {
-   "nav": 23.3328,
+   "nav": 23.3655,
    "cat": "combo_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Nippon India Gold Savings Fund": {
-   "nav": 49.3384,
+   "nav": 49.3428,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Nippon India Silver ETF FOF": {
-   "nav": 22.3284,
+   "nav": 22.4346,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Quantum Gold ETF FOF": {
-   "nav": 47.4301,
+   "nav": 47.4022,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "SBI GOLD FUND": {
-   "nav": 37.8094,
+   "nav": 37.8087,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "SBI Silver ETF Fund of Fund": {
-   "nav": 15.693,
+   "nav": 15.7763,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Tata Gold ETF Fund of Fund": {
-   "nav": 19.0748,
+   "nav": 19.0586,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Tata Silver ETF Fund of Fund": {
-   "nav": 19.3516,
+   "nav": 19.4457,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "The Wealth Company Gold ETF FOF": {
-   "nav": 7.9011,
+   "nav": 7.9054,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Union Gold ETF Fund of Fund": {
-   "nav": 14.1797,
+   "nav": 14.2027,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Edelweiss Gold ETF": {
-   "nav": 124.1595,
+   "nav": 124.1128,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "HDFC Gold ETF": {
-   "nav": 105.9307,
+   "nav": 105.8896,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ICICI Prudential Gold ETF": {
-   "nav": 106.2833,
+   "nav": 106.2431,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "KOTAK GOLD ETF": {
    "nav": 103.5067,
@@ -1636,44 +1636,44 @@
    "date": "18-Dec-2026"
   },
   "LIC MF Gold Exchange Traded Fund": {
-   "nav": 111.8727,
+   "nav": 111.8308,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Motilal Oswal Gold ETF": {
-   "nav": 122.9053,
+   "nav": 122.8582,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Quantum Gold ETF": {
-   "nav": 102.6894,
+   "nav": 102.6486,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Tata Gold Exchange Traded Fund": {
-   "nav": 12.0813,
+   "nav": 12.0769,
    "cat": "gold_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Union Gold ETF": {
-   "nav": 121.6795,
+   "nav": 121.6342,
    "cat": "gold_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Edelweiss Silver ETF": {
-   "nav": 147.4753,
+   "nav": 147.7447,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "HDFC Silver ETF": {
-   "nav": 140.8784,
+   "nav": 141.1432,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "ICICI PRUDENTIAL SILVER ETF": {
-   "nav": 146.5149,
+   "nav": 146.788,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Kotak Silver ETF": {
    "nav": 14.269,
@@ -1681,14 +1681,14 @@
    "date": "18-Dec-2026"
   },
   "Motilal Oswal Silver ETF": {
-   "nav": 146.2066,
+   "nav": 146.4713,
    "cat": "silver_etf",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   },
   "Tata Silver Exchange Traded Fund": {
-   "nav": 14.3773,
+   "nav": 14.4033,
    "cat": "silver_fof",
-   "date": "18-Dec-2026"
+   "date": "21-Dec-2026"
   }
  },
  "spark": {
